@@ -1,0 +1,4 @@
+{"unit": "mm", "targets": [
+ {"name": "diameter x", "measure": "size", "axis": "x", "value": 241.92, "status": "verified", "source": "keliling 760 mm, tengah rentang FIBA 750-770"},
+ {"name": "diameter y", "measure": "size", "axis": "y", "value": 241.92, "status": "verified", "source": "keliling 760 mm, tengah rentang FIBA 750-770"},
+ {"name": "diameter z", "measure": "size", "axis": "z", "value": 241.92, "status": "verified", "source": "keliling 760 mm, tengah rentang FIBA 750-770"}]}

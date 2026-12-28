@@ -1,0 +1,28 @@
+:root { --latar: #e6e2da; --tinta: #1d1a16; --redup: #544d43; color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: var(--latar); color: var(--tinta); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.0625rem/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+#panggung, .poster { position: fixed; inset: 0; width: 100%; height: 100lvh; display: block; }
+#panggung { opacity: 0; transition: opacity .5s; cursor: grab; }
+#panggung:active { cursor: grabbing; }
+#panggung:focus-visible { outline: 2px solid var(--tinta); outline-offset: -6px; }
+[data-gl="siap"] #panggung { opacity: 1; }
+/* Gambar diam tampil lebih dulu, lalu ditutup kanvas begitu model siap. Bila WebGL gagal, gambar inilah yang tinggal. */
+.poster { object-fit: cover; object-position: 78% 50%; transition: visibility 0s .5s; }
+[data-gl="siap"] .poster { visibility: hidden; }
+main { position: relative; pointer-events: none; }
+main > section { min-height: 160svh; display: grid; align-content: center; padding: 6rem clamp(1.25rem, 6vw, 6rem); }
+main > :is(section:first-child, section:last-child) { min-height: 100svh; }
+main > section:nth-child(even) { justify-content: end; }
+.teks { max-width: 26rem; pointer-events: auto; }
+h1, h2 { margin: 0 0 1rem; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, serif; font-weight: 400; letter-spacing: -.015em; line-height: 1.06; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 5.6vw, 4.5rem); }
+h2 { font-size: clamp(2rem, 3.8vw, 3rem); }
+p { margin: 0; color: var(--redup); text-wrap: pretty; }
+@media (max-aspect-ratio: 1) {
+  main > section { align-content: end; padding-bottom: 42svh; } /* kamera berhenti di tengah bagian, saat 30svh terbawahnya masih di luar layar */
+  main > :is(section:first-child, section:last-child) { padding-bottom: 12svh; }
+  main > section.atas { align-content: start; padding-top: 56svh; }
+  main > section:nth-child(even) { justify-content: start; }
+}
+@media (prefers-reduced-motion: reduce) { #panggung, .poster { transition: none; } }

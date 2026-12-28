@@ -1,0 +1,4 @@
+{"unit": "mm", "targets": [
+ {"name": "tinggi di sumbu tangkai", "measure": "size", "axis": "z", "part": "jeruk", "value": 82.1, "status": "estimated", "source": "siluet ref-01 pada diameter 77 mm"},
+ {"name": "diameter x", "measure": "size", "axis": "x", "part": "jeruk", "value": 77, "status": "estimated", "source": "Valencia 74,66-79,54 mm (USAMV), kode ukuran 4 Codex"},
+ {"name": "diameter y", "measure": "size", "axis": "y", "part": "jeruk", "value": 78, "status": "estimated", "source": "Valencia 74,66-79,54 mm (USAMV), kode ukuran 4 Codex"}]}

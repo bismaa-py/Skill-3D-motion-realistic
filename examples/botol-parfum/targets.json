@@ -1,0 +1,11 @@
+{"unit": "mm", "targets": [
+ {"name": "tinggi botol", "measure": "size", "axis": "z", "part": "kaca", "value": 118.2, "status": "verified", "source": "katalog Stoelzle hal. 8"},
+ {"name": "lebar botol", "measure": "size", "axis": "x", "part": "kaca", "value": 60.7, "status": "verified", "source": "katalog Stoelzle hal. 8"},
+ {"name": "tebal botol", "measure": "size", "axis": "y", "part": "kaca", "value": 32.0, "status": "verified", "source": "katalog Stoelzle hal. 8"},
+ {"name": "volume kaca", "measure": "volume", "part": "kaca", "value": 100.0, "unit": "cm3", "status": "verified", "source": "berat 250 g / 2,5 g per cm3"},
+ {"name": "volume cairan", "measure": "volume", "part": "kaca_cairan", "value": 100.0, "unit": "cm3", "status": "verified", "source": "isi nominal"},
+ {"name": "ring leher", "measure": "section", "axis": "z", "offset": 116.5, "extent": "x", "part": "kaca", "value": 15.3, "status": "verified", "source": "gambar teknis FEA 15"},
+ {"name": "diameter tutup", "measure": "size", "axis": "x", "part": "tutup", "value": 30.0, "status": "verified", "source": "katalog Touche"},
+ {"name": "tinggi tutup", "measure": "size", "axis": "z", "part": "tutup", "value": 28.2, "status": "verified", "source": "katalog Touche"},
+ {"name": "diameter selang", "measure": "section", "axis": "z", "offset": 72, "extent": "y", "part": "selang", "value": 1.6, "status": "verified", "source": "gambar teknis pompa"}
+]}
