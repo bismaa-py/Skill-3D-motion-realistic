@@ -92,22 +92,14 @@ Minta seperti biasa, misalnya "buatkan video 3D sepatu ini yang realistis", dan 
 
 ## Cara kerjanya
 
-```mermaid
-flowchart LR
-  A["Cari foto<br>dan ukuran"] --> P{"Acuan<br>cukup?"}
-  P -->|ya| B["Bentuk"]
-  P -->|belum| A
-  B --> Q{"Ukuran dan<br>siluet cocok?"}
-  Q -->|ya| C["Bahan, cahaya,<br>dan gerak"]
-  Q -->|belum| B
-  C --> R{"Sudah mirip<br>acuannya?"}
-  R -->|ya| D["Render akhir<br>dan laporan"]
-  R -->|belum| C
-```
+Setiap langkah punya syarat. Claude tidak lanjut sebelum syaratnya terpenuhi, karena salah bentuk yang baru ketahuan setelah bahannya jadi berarti mengulang semuanya.
 
-Tiga pemeriksaan itu menahan langkah berikutnya sampai buktinya ada. Salah bentuk yang baru ketahuan setelah bahannya jadi berarti mengulang semuanya.
-
-Laporannya memisahkan tiga hal: yang terukur, yang baru perkiraan mata, dan yang belum terbukti.
+| Langkah | Yang dikerjakan | Syarat lolos |
+|---|---|---|
+| **1. Acuan** | Mencari foto benda aslinya dari beberapa sudut, lalu mencatat ukuran, sumber, dan lisensinya | Fotonya sudah dibuka dan dicatat cirinya, bukan hanya ditemukan |
+| **2. Bentuk** | Membangun dari siluet besar ke detail kecil | Ukuran resminya meleset di bawah 1%, dan siluetnya cocok dengan foto |
+| **3. Bahan, cahaya, gerak** | Mencocokkan tiap permukaan dengan fotonya, dan menghitung gerak dari massa dan gaya | Tidak ada selisih besar yang tersisa, atau batasnya dijelaskan |
+| **4. Hasil akhir** | Merender penuh atau meringankan website, lalu menulis laporan | Laporannya memisahkan yang terukur, yang baru perkiraan, dan yang belum terbukti |
 
 ## Isi repo
 
